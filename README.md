@@ -20,7 +20,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | [**SQL Data Warehouse**](https://github.com/aimanmakhrout/sql-data-warehouse-project) | CRM + ERP → Medallion DWH (Bronze/Silver/Gold), star schema, data-quality tests | SQL Server · T-SQL |
-| **Telecom Data Pipeline** _(repo coming soon)_ | Real-time CDR pipeline: Kafka ingestion → Spark transformation → SQL billing | Kafka · Spark · Python · SQL |
+| [**Telecom Data Pipeline**](https://github.com/aimanmakhrout/telecom-data-pipeline) | Real-time CDR pipeline: Kafka ingestion → Spark transformation → SQL billing | Kafka · Spark · Python · SQL |
 | [GCP ELT Pipeline](https://github.com/aimanmakhrout/gcp-elt-pipeline) | Daily API ingestion → BigQuery (Medallion, SQL dedup) → Looker Studio, scheduled with GitHub Actions | Python · BigQuery · Docker · GitHub Actions |
 | **World-Watcher Agent** _(repo coming soon)_ | Multi-agent system that monitors GitHub repos, from detection to reporting | LangGraph · PostgreSQL · Python |
 
